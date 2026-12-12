@@ -39,8 +39,7 @@ birdokulo – a bird's eye
 ```
 
 *birdokulo* is Esperanto: *birdo* (bird) and *okulo* (eye) – a bird's eye, the view from above that sees every street
-and every house. Say *bir-do-KU-lo*. On the command line it is `birdokulo`, with `birdo` – Esperanto for bird – as a short alias. **OPEN**: the
-compound is not in a dictionary yet; to be confirmed (PIV or a speaker) before it is published.
+and every house. Say *bir-do-KU-lo*. On the command line it is `birdokulo`, with `birdo` – Esperanto for bird – as a short alias.
 
 Everything here is generated: edit `generate.py` (the drawing) – `brandkit.py` (the export) stays as it is – then run
 `python3 generate.py` (needs `rsvg-convert` from Homebrew `librsvg`). It writes `svg/`, `png/` and `web/`.
